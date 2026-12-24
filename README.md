@@ -1,5 +1,13 @@
 ## Hi there 👋
 
+### I'm Giovanni Penido, I am a front-end developer, I'm currently learning:
+<br>
+
+![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
+<br>
+![CSS](https://img.shields.io/badge/css-%23663399.svg?style=for-the-badge&logo=css&logoColor=white)
+
+[![Giovanni's GitHub stats](https://github-stats-extended.vercel.app/api?username=G-00-G)](https://github.com/stats-organization/github-stats-extended)
 <!--
 **G-00-G/G-00-G** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
